@@ -1,0 +1,71 @@
+/**
+ * All of the CSS for your public-facing functionality should be
+ * included in this file.
+ */
+
+.sitemap-wrapper {
+    margin: 20px 0;
+    font-family: inherit;
+}
+
+.sitemap-section {
+    margin-bottom: 30px;
+}
+
+.sitemap-title {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #0073aa;
+    color: #333;
+}
+
+.sitemap-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    column-count: 2;
+    column-gap: 30px;
+}
+
+.sitemap-list li {
+    margin-bottom: 8px;
+    padding: 5px 0;
+    border-bottom: 1px solid #f0f0f0;
+    break-inside: avoid;
+}
+
+.sitemap-list a {
+    text-decoration: none;
+    color: #0073aa;
+    transition: color 0.2s ease;
+}
+
+.sitemap-list a:hover {
+    color: #005177;
+    text-decoration: underline;
+}
+
+/* Specific section styling */
+.sitemap-pages .sitemap-title {
+    border-bottom-color: #28a745;
+    color: #28a745;
+}
+
+.sitemap-posts .sitemap-title {
+    border-bottom-color: #dc3545;
+    color: #dc3545;
+}
+
+.sitemap-cpt .sitemap-title {
+    border-bottom-color: #ffc107;
+    color: #e68900;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .sitemap-list {
+        column-count: 1;
+    }
+}
